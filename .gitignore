@@ -1,0 +1,4 @@
+blockchain/node_modules/
+blockchain/build/
+blockchain/migrations/
+blockchain/test/
